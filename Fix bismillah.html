@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nifas Care: Edukasi & Deteksi Dini</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .tab-button.active {
+            border-color: #ec4899; /* pink-400 */
+            background-color: #fdf2f8; /* pink-50 */
+            color: #be185d; /* pink-700 */
+            font-weight: 600;
+        }
+        .tab-content {
+            display: none;
+        }
+        .tab-content.active {
+            display: block;
+        }
+        /* Animasi fade-in */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in {
+            animation: fadeIn 0.5s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-6 max-w-4xl">
+        <!-- Header -->
+        <header class="text-center mb-6">
+            <h1 class="text-3xl md:text-4xl font-bold text-pink-700">Nifas Care</h1>
+            <p class="text-gray-600 mt-2">Kenali Tanda Bahaya, Lindungi Ibu dan Buah Hati</p>
+        </header>
+
+        <!-- Navigasi Tab -->
+        <nav class="flex justify-center border-b border-gray-200 mb-6">
+            <button onclick="showTab('beranda')" class="tab-button active flex-1 md:flex-none text-center p-3 md:px-6 border-b-2 border-transparent text-gray-600 hover:text-pink-600 transition-colors">Beranda</button>
+            <button onclick="showTab('materi')" class="tab-button flex-1 md:flex-none text-center p-3 md:px-6 border-b-2 border-transparent text-gray-600 hover:text-pink-600 transition-colors">Materi</button>
+            <button onclick="showTab('kuis')" class="tab-button flex-1 md:flex-none text-center p-3 md:px-6 border-b-2 border-transparent text-gray-600 hover:text-pink-600 transition-colors">Kuis</button>
+            <button onclick="showTab('deteksi')" class="tab-button flex-1 md:flex-none text-center p-3 md:px-6 border-b-2 border-transparent text-gray-600 hover:text-pink-600 transition-colors">Deteksi Risiko</button>
+        </nav>
+
+        <main>
+            <!-- Konten Beranda -->
+            <div id="beranda" class="tab-content active fade-in">
+                <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                    <div class="flex justify-center mb-4">
+                        <svg class="w-20 h-20 text-pink-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        </svg>
+                    </div>
+                    <h2 class="text-2xl font-bold mb-2 text-pink-700">Selamat Datang di Nifas Care</h2>
+                    <p class="mb-4 text-gray-600">Aplikasi edukasi untuk membantu para ibu dan keluarga mengenali tanda-tanda bahaya selama masa nifas. Kesehatan Anda adalah prioritas kami.</p>
+                    <p class="text-gray-500">Gunakan menu di atas untuk mulai mempelajari materi, menguji pemahaman Anda, atau melakukan deteksi risiko dini.</p>
+                </div>
+            </div>
+
+            <!-- Konten Materi -->
+            <div id="materi" class="tab-content fade-in">
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h2 class="text-2xl font-bold mb-4 text-pink-700 border-b pb-2 flex items-center gap-2">
+                        <svg class="w-7 h-7" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" /></svg>
+                        Mengenal Tanda Bahaya Masa Nifas
+                    </h2>
+                    <p class="mb-4">Masa nifas adalah periode 6 minggu (±42 hari) setelah persalinan. Pada masa ini, tubuh ibu mengalami pemulihan. Penting bagi ibu dan keluarga untuk mengenali tanda bahaya yang mungkin terjadi.</p>
+                    
+                    <div class="space-y-4">
+                        <details class="group bg-gray-50 p-4 rounded-lg">
+                            <summary class="font-semibold cursor-pointer flex justify-between items-center">Perdarahan Berlebihan
+                                <svg class="w-5 h-5 group-open:rotate-180 transition-transform" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" /></svg>
+                            </summary>
+                            <div class="mt-3 text-gray-700"><p><strong>Gejala:</strong> Keluar darah sangat banyak (ganti pembalut setiap 15-30 menit) atau keluar gumpalan darah besar, disertai nyeri perut hebat.</p><p><strong>Penyebab:</strong> Rahim tidak berkontraksi (atonia uteri), robekan jalan lahir, atau sisa plasenta.</p><p><strong>Penanganan Awal:</strong> Baringkan ibu miring kiri, ganjal kaki lebih tinggi, susukan bayi untuk merangsang kontraksi, dan segera ke fasilitas kesehatan.</p></div>
+                        </details>
+
+                        <details class="group bg-gray-50 p-4 rounded-lg">
+                            <summary class="font-semibold cursor-pointer flex justify-between items-center">Cairan Berbau dari Jalan Lahir / Infeksi
+                                <svg class="w-5 h-5 group-open:rotate-180 transition-transform" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" /></svg>
+                            </summary>
+                            <div class="mt-3 text-gray-700"><p><strong>Gejala:</strong> Demam lebih dari 2 hari (≥38°C), keluar cairan berbau busuk dari jalan lahir, nyeri perut bawah, atau luka jahitan bengkak, merah, dan bernanah.</p><p><strong>Penyebab:</strong> Infeksi pada rahim (endometritis), saluran kemih, payudara (mastitis), atau luka jahitan.</p><p><strong>Penanganan Awal:</strong> Jaga kebersihan area genital, ganti pembalut sesering mungkin, minum cukup air, dan segera periksakan diri.</p></div>
+                        </details>
+
+                        <details class="group bg-gray-50 p-4 rounded-lg">
+                            <summary class="font-semibold cursor-pointer flex justify-between items-center">Preeklamsia / Eklamsia Nifas
+                                <svg class="w-5 h-5 group-open:rotate-180 transition-transform" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" /></svg>
+                            </summary>
+                            <div class="mt-3 text-gray-700"><p><strong>Gejala:</strong> Sakit kepala hebat, pandangan kabur, bengkak pada wajah atau tangan, dan bisa disertai kejang.</p><p><strong>Penyebab:</strong> Tekanan darah sangat tinggi yang berbahaya.</p><p><strong>Penanganan Awal:</strong> Jika terjadi kejang, posisikan ibu miring, jauhkan benda berbahaya, dan jangan masukkan apapun ke mulut. Ini adalah kondisi darurat, segera cari pertolongan medis.</p></div>
+                        </details>
+                        
+                        <details class="group bg-gray-50 p-4 rounded-lg">
+                            <summary class="font-semibold cursor-pointer flex justify-between items-center">Masalah pada Payudara
+                                <svg class="w-5 h-5 group-open:rotate-180 transition-transform" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" /></svg>
+                            </summary>
+                            <div class="mt-3 text-gray-700"><p><strong>Gejala:</strong> Payudara bengkak, merah, terasa nyeri hebat, dan disertai demam (mastitis).</p><p><strong>Penyebab:</strong> Saluran ASI tersumbat atau infeksi bakteri.</p><p><strong>Penanganan Awal:</strong> Kompres hangat, tetap susui bayi atau pompa ASI secara teratur untuk mengosongkan payudara, dan konsultasikan ke dokter.</p></div>
+                        </details>
+
+                        <details class="group bg-gray-50 p-4 rounded-lg">
+                            <summary class="font-semibold cursor-pointer flex justify-between items-center">Gangguan Psikologis Berat
+                                <svg class="w-5 h-5 group-open:rotate-180 transition-transform" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" /></svg>
+                            </summary>
+                            <div class="mt-3 text-gray-700"><p><strong>Gejala:</strong> Kesedihan mendalam dan terus-menerus lebih dari 2 minggu, tidak mau merawat diri atau bayi, cemas berlebihan, hingga muncul pikiran menyakiti diri sendiri atau bayi.</p><p><strong>Penyebab:</strong> Depresi pascapersalinan.</p><p><strong>Penanganan Awal:</strong> Berbicara dengan pasangan atau orang terdekat, cari dukungan, dan jangan ragu untuk mencari bantuan profesional (psikolog/psikiater).</p></div>
+                        </details>
+                    </div>
+
+                    <div class="mt-8 p-4 bg-pink-50 border-l-4 border-pink-500 rounded-r-lg">
+                        <h3 class="text-xl font-bold text-pink-800 mb-2">Ingat Langkah LICAKTI!</h3>
+                        <p><strong>LIHAT:</strong> Perhatikan perubahan fisik dan emosional ibu.</p><p><strong>CARI TAHU:</strong> Tanyakan apa yang dirasakan ibu setiap hari.</p><p><strong>KENALI:</strong> Kenali gejala yang merupakan tanda bahaya.</p><p><strong>TEMUKAN SOLUSI:</strong> Lakukan penanganan awal yang tepat.</p><p><strong>INGAT:</strong> Jangan tunda untuk segera membawa ibu ke fasilitas kesehatan jika menemukan tanda bahaya.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Konten Kuis -->
+            <div id="kuis" class="tab-content fade-in">
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h2 class="text-2xl font-bold mb-4 text-pink-700 border-b pb-2 flex items-center gap-2">
+                        <svg class="w-7 h-7" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9 5.25h.008v.008H12v-.008z" /></svg>
+                        Kuis Pemahaman Nifas
+                    </h2>
+                    <div id="quiz-container">
+                        <p class="mb-4">Uji pemahaman Anda tentang tanda bahaya nifas dengan menjawab beberapa pertanyaan berikut.</p>
+                        <button onclick="startQuiz()" class="w-full bg-pink-600 text-white font-bold py-3 px-4 rounded-lg hover:bg-pink-700 transition-colors">Mulai Kuis</button>
+                    </div>
+                    <div id="quiz-result" class="hidden text-center">
+                        <h3 id="result-title" class="text-xl font-bold mb-2"></h3>
+                        <p id="result-text" class="mb-4"></p>
+                        <button onclick="startQuiz()" class="bg-pink-600 text-white font-bold py-2 px-6 rounded-lg hover:bg-pink-700 transition-colors">Coba Lagi</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Konten Deteksi Risiko -->
+            <div id="deteksi" class="tab-content fade-in">
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h2 class="text-2xl font-bold mb-4 text-pink-700 border-b pb-2 flex items-center gap-2">
+                        <svg class="w-7 h-7" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.286zm0 13.036h.008v.008h-.008v-.008z" /></svg>
+                        Deteksi Risiko Dini
+                    </h2>
+                    <p class="mb-6">Jawab pertanyaan berikut sesuai dengan kondisi yang Anda rasakan saat ini untuk mengetahui tingkat risiko Anda.</p>
+                    <form id="risk-form" class="space-y-5"></form>
+                    <div id="risk-result" class="hidden mt-6 p-5 rounded-lg text-center">
+                        <h3 id="risk-category" class="text-2xl font-bold mb-2"></h3>
+                        <p id="risk-score" class="mb-3"></p>
+                        <p id="risk-advice" class=""></p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="text-center mt-8 text-sm text-gray-500">
+            <p>Aplikasi ini bertujuan untuk edukasi dan bukan pengganti konsultasi medis profesional.</p>
+            <p>&copy; 2025 Nifas Care</p>
+        </footer>
+    </div>
+
+    <script>
+        const quizQuestions = [
+            { question: "Berapa lama periode masa nifas normal berlangsung?", options: ["2 minggu", "6 minggu (42 hari)", "3 bulan", "1 minggu"], answer: "6 minggu (42 hari)" },
+            { question: "Mana yang merupakan tanda bahaya perdarahan pasca-salin?", options: ["Darah nifas berwarna merah di minggu pertama", "Ganti pembalut 1-2 kali sehari", "Harus ganti pembalut setiap 30 menit karena penuh", "Darah nifas berhenti total setelah 3 hari"], answer: "Harus ganti pembalut setiap 30 menit karena penuh" },
+            { question: "Sakit kepala hebat dan pandangan kabur pada masa nifas bisa menjadi gejala...", options: ["Kelelahan biasa", "Kurang tidur", "Preeklamsia", "Anemia"], answer: "Preeklamsia" },
+            { question: "Jika payudara menjadi bengkak, merah, nyeri, dan disertai demam, tindakan pertama yang tepat adalah...", options: ["Berhenti menyusui bayi", "Kompres dingin", "Tetap susui bayi dan kompres hangat", "Minum antibiotik tanpa resep"], answer: "Tetap susui bayi dan kompres hangat" },
+            { question: "Merasa sangat sedih dan tidak mau merawat bayi selama lebih dari 2 minggu bisa menjadi tanda...", options: ["Baby blues yang normal", "Kecapekan", "Depresi pascapersalinan", "Hanya butuh liburan"], answer: "Depresi pascapersalinan" }
+        ];
+
+        const riskQuestions = [
+            { question: "Apakah Anda mengalami perdarahan hebat (ganti pembalut < 1 jam) atau keluar gumpalan darah besar?", score: 3 },
+            { question: "Apakah Anda mengalami demam tinggi (≥38°C) selama lebih dari 2 hari?", score: 2 },
+            { question: "Apakah Anda mengeluarkan cairan berbau tidak sedap dari jalan lahir?", score: 2 },
+            { question: "Apakah Anda merasakan sakit kepala yang sangat hebat atau pandangan menjadi kabur?", score: 3 },
+            { question: "Apakah ada bengkak di wajah, tangan, atau kaki Anda?", score: 2 },
+            { question: "Apakah Anda merasakan nyeri, kemerahan, atau bengkak pada salah satu betis?", score: 2 },
+            { question: "Apakah Anda mengalami kesulitan bernapas atau nyeri dada tiba-tiba?", score: 3 },
+            { question: "Apakah payudara Anda terasa sangat nyeri, bengkak, merah, dan panas saat disentuh?", score: 1 },
+            { question: "Apakah Anda merasa sangat sedih, putus asa, atau memiliki pikiran untuk menyakiti diri sendiri/bayi?", score: 3 }
+        ];
+
+        let currentQuestionIndex = 0;
+        let score = 0;
+
+        function showTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+            document.querySelectorAll('.tab-button').forEach(b => b.classList.remove('active'));
+            document.getElementById(tabId).classList.add('active');
+            event.currentTarget.classList.add('active');
+        }
+
+        function startQuiz() {
+            currentQuestionIndex = 0;
+            score = 0;
+            document.getElementById('quiz-result').classList.add('hidden');
+            displayQuestion();
+        }
+
+        function displayQuestion() {
+            const quizContainer = document.getElementById('quiz-container');
+            if (currentQuestionIndex < quizQuestions.length) {
+                const q = quizQuestions[currentQuestionIndex];
+                let optionsHtml = q.options.map(option => `<button onclick="selectAnswer('${option}')" class="w-full text-left bg-gray-100 p-3 my-2 rounded-lg hover:bg-pink-100 transition-colors">${option}</button>`).join('');
+                quizContainer.innerHTML = `<p class="font-semibold mb-4">${currentQuestionIndex + 1}. ${q.question}</p><div>${optionsHtml}</div>`;
+            } else {
+                showResult();
+            }
+        }
+
+        function selectAnswer(selectedOption) {
+            if (selectedOption === quizQuestions[currentQuestionIndex].answer) {
+                score++;
+            }
+            currentQuestionIndex++;
+            displayQuestion();
+        }
+
+        function showResult() {
+            document.getElementById('quiz-container').innerHTML = '';
+            const resultDiv = document.getElementById('quiz-result');
+            const resultTitle = document.getElementById('result-title');
+            const resultText = document.getElementById('result-text');
+            resultTitle.textContent = `Skor Anda: ${score} dari ${quizQuestions.length}`;
+            let message = "";
+            if (score === quizQuestions.length) message = "Luar biasa! Pemahaman Anda sangat baik.";
+            else if (score >= quizQuestions.length / 2) message = "Bagus! Anda sudah cukup paham. Tingkatkan lagi ya.";
+            else message = "Ayo pelajari lagi materinya agar lebih paham.";
+            resultText.textContent = message;
+            resultDiv.classList.remove('hidden');
+        }
+
+        function renderRiskQuestions() {
+            const form = document.getElementById('risk-form');
+            form.innerHTML = riskQuestions.map((q, index) => `
+                <div class="p-4 border rounded-lg bg-gray-50">
+                    <label class="font-medium">${index + 1}. ${q.question}</label>
+                    <div class="flex items-center space-x-6 mt-2">
+                        <label class="flex items-center"><input type="radio" name="risk${index}" value="${q.score}" onchange="calculateRisk()" class="mr-2 h-4 w-4 text-pink-600 focus:ring-pink-500"> Ya</label>
+                        <label class="flex items-center"><input type="radio" name="risk${index}" value="0" onchange="calculateRisk()" class="mr-2 h-4 w-4 text-pink-600 focus:ring-pink-500" checked> Tidak</label>
+                    </div>
+                </div>`).join('');
+        }
+
+        function calculateRisk() {
+            let totalScore = 0;
+            document.querySelectorAll('#risk-form input[type="radio"]:checked').forEach(input => {
+                totalScore += parseInt(input.value);
+            });
+            displayRiskResult(totalScore);
+        }
+
+        function displayRiskResult(totalScore) {
+            const resultDiv = document.getElementById('risk-result');
+            const categoryEl = document.getElementById('risk-category');
+            const scoreEl = document.getElementById('risk-score');
+            const adviceEl = document.getElementById('risk-advice');
+            
+            resultDiv.className = 'mt-6 p-5 rounded-lg text-center'; // Reset classes
+            resultDiv.classList.remove('hidden');
+
+            if (totalScore === 0) {
+                resultDiv.classList.add('bg-green-100', 'text-green-800');
+                categoryEl.textContent = 'Risiko Rendah';
+                adviceEl.textContent = 'Tidak ada gejala bahaya yang terdeteksi saat ini. Tetap jaga kesehatan, nutrisi, dan istirahat yang cukup. Terus pantau kondisi Anda.';
+            } else if (totalScore <= 2) {
+                resultDiv.classList.add('bg-yellow-100', 'text-yellow-800');
+                categoryEl.textContent = 'Risiko Sedang';
+                adviceEl.textContent = 'Ada beberapa gejala yang perlu diwaspadai. Pantau kondisi Anda dengan ketat. Jika gejala tidak membaik atau bertambah parah, segera konsultasikan dengan bidan atau dokter.';
+            } else {
+                resultDiv.classList.add('bg-red-100', 'text-red-800');
+                categoryEl.textContent = 'Risiko Tinggi';
+                adviceEl.textContent = 'Gejala yang Anda alami mengindikasikan kondisi serius. Ini adalah keadaan darurat. JANGAN TUNDA, SEGERA cari pertolongan medis di fasilitas kesehatan terdekat (puskesmas, klinik, atau rumah sakit).';
+            }
+            scoreEl.textContent = `Total Skor Risiko Anda: ${totalScore}`;
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            renderRiskQuestions();
+            calculateRisk();
+        });
+    </script>
+</body>
+</html>
+
